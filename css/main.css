@@ -1,0 +1,18 @@
+body {
+    margin:0;
+    background:#fff5f5;
+    font-family:cursive;
+}
+
+h2 { 
+    color:#c62828; 
+    text-align:center; 
+    margin-top:36px; 
+}
+
+.error {
+    color:#c62828;
+    text-align:center;
+    margin-top:50px;
+    font-size:22px;
+}
